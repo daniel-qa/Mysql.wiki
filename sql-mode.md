@@ -9,7 +9,7 @@ https://www.azureunali.com/dbmysql-sql-mode%E7%9A%84%E8%A8%AD%E5%AE%9A/
 
 * STRICT_TRANS_TABLES  (嚴格模式)
 ```
-設置它，表示啟用嚴格模式。 
+使用嚴格模式。 
 
 注意 STRICT_TRANS_TABLES 不是幾種策略的組合，單獨指 INSERT、UPDATE出現少值或無效值該如何處理:
 
