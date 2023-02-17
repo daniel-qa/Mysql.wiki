@@ -32,3 +32,8 @@ that has no explicit DEFAULT clause in its definition
 ```
 设置该值，mysql数据库不允许插入零日期，插入零日期会抛出错误而不是警告。
 ```
+
+* ERROR_FOR_DIVISION_BY_ZERO
+```
+在INSERT或UPDATE过程中，如果数据被零除，则产生错误而非警告。如 果未给出该模式，那么数据被零除时MySQL返回NULL
+```
