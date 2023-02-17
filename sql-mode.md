@@ -7,7 +7,7 @@ sql-mode="NO_ENGINE_SUBSTITUTION"
 ```
 https://www.azureunali.com/dbmysql-sql-mode%E7%9A%84%E8%A8%AD%E5%AE%9A/
 
-* STRICT_TRANS_TABLES
+* STRICT_TRANS_TABLES  (嚴格模式)
 ```
 設置它，表示啟用嚴格模式。 
 
