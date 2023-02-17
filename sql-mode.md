@@ -13,8 +13,9 @@ sql-mode="NO_ENGINE_SUBSTITUTION"
 
 注意 STRICT_TRANS_TABLES 不是幾種策略的組合，單獨指 INSERT、UPDATE出現少值或無效值該如何處理:
 
-前面提到的把 ‘’ 傳給int，嚴格模式下非法，若啟用非嚴格模式則變成0，產生一個warning
-Out Of Range，變成插入最大邊界值
+前面提到的把 ‘’ 傳給int，嚴格模式下非法，
+
+若啟用非嚴格模式則變成0，產生一個 warning Out Of Range，變成插入最大邊界值
 
 A value is missing when a new row to be inserted does not contain a value for a non-NULL column 
 that has no explicit DEFAULT clause in its definition
