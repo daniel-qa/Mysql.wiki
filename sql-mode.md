@@ -21,3 +21,8 @@ A value is missing when a new row to be inserted does not contain a value for a 
 that has no explicit DEFAULT clause in its definition
 
 ```
+
+* ** NO_ZERO_IN_DATE**
+```
+在严格模式下，不允许日期和月份为零
+```
