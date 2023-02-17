@@ -7,7 +7,7 @@ sql-mode="NO_ENGINE_SUBSTITUTION"
 ```
 https://www.azureunali.com/dbmysql-sql-mode%E7%9A%84%E8%A8%AD%E5%AE%9A/
 
-* **STRICT_TRANS_TABLES**
+* STRICT_TRANS_TABLES
 ```
 設置它，表示啟用嚴格模式。 
 
@@ -25,4 +25,8 @@ that has no explicit DEFAULT clause in its definition
 * ** NO_ZERO_IN_DATE**
 ```
 在严格模式下，不允许日期和月份为零
+```
+* NO_ZERO_DATE
+```
+设置该值，mysql数据库不允许插入零日期，插入零日期会抛出错误而不是警告。
 ```
