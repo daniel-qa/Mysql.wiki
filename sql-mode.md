@@ -7,6 +7,8 @@ sql-mode="NO_ENGINE_SUBSTITUTION"
 ```
 https://www.azureunali.com/dbmysql-sql-mode%E7%9A%84%E8%A8%AD%E5%AE%9A/
 
+http://xstarcd.github.io/wiki/MySQL/MySQL-sql-mode.html
+
 * STRICT_TRANS_TABLES  (嚴格模式)
 ```
 使用嚴格模式。 
