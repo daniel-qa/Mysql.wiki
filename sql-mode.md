@@ -1,4 +1,4 @@
-
+* 設定範例
 ```
 sql-mode="STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION"
 ```
@@ -7,7 +7,7 @@ sql-mode="NO_ENGINE_SUBSTITUTION"
 ```
 
 
-* STRICT_TRANS_TABLES
+* **STRICT_TRANS_TABLES**
 ```
 設置它，表示啟用嚴格模式。 
 
