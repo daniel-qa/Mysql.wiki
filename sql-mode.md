@@ -37,3 +37,8 @@ that has no explicit DEFAULT clause in its definition
 ```
 在 INSERT 或 UPDATE 过程中，如果数据被零除，则产生错误而非警告。如 果未给出该模式，那么数据被零除时 MySQL 返回 NULL
 ```
+
+* NO_ENGINE_SUBSTITUTION
+```
+如果需要的存储引擎被禁用或未编译，那么抛出错误。不设置此值时，用默认的存储引擎替代，并抛出一个异常
+```
