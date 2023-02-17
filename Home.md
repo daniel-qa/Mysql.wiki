@@ -4,6 +4,6 @@ Welcome to the Mysql wiki!
 
 * [資料庫設定](https://github.com/daniel-qa/Mysql/wiki/%E8%B3%87%E6%96%99%E5%BA%AB%E8%A8%AD%E5%AE%9A)
  
- > * [sql-mode]() 
+ > * [sql-mode](https://github.com/daniel-qa/Mysql/wiki/sql-mode) 
 
 * [問題排除](https://github.com/daniel-qa/Mysql/wiki/%E5%95%8F%E9%A1%8C%E6%8E%92%E9%99%A4)
