@@ -35,5 +35,5 @@ that has no explicit DEFAULT clause in its definition
 
 * ERROR_FOR_DIVISION_BY_ZERO
 ```
-在INSERT或UPDATE过程中，如果数据被零除，则产生错误而非警告。如 果未给出该模式，那么数据被零除时MySQL返回NULL
+在INSERT或UPDATE过程中，如果数据被零除，则产生错误而非警告。如 果未给出该模式，那么数据被零除时 MySQL 返回 NULL
 ```
