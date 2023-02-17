@@ -5,7 +5,7 @@ sql-mode="STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGI
 ```
 sql-mode="NO_ENGINE_SUBSTITUTION"
 ```
-
+https://www.azureunali.com/dbmysql-sql-mode%E7%9A%84%E8%A8%AD%E5%AE%9A/
 
 * **STRICT_TRANS_TABLES**
 ```
