@@ -3,8 +3,13 @@
 
 
 ### Buffer Pool 
+* 就是缓存池的意思。
 
-就是缓存池的意思。
+* 設定 innodb_buffer_pool_size [#](https://www.jinnsblog.com/2021/12/how-to-set-innodb-buffer-pool-size.html)
+```
+
+```
+
 
 https://bbs.huaweicloud.com/blogs/339148
 
