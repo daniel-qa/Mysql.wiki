@@ -34,7 +34,11 @@ innodb_buffer_pool_size = 2G (或者 innodb_buffer_pool_size = 2048*1024*1024)
 
 ```
 
-
+情境二：資料庫透過Docker安裝
+``
+# 將值設成600MB
+command: --innodb-buffer-pool-size=600M
+```
 
 ### Buffer Pool 說明
 https://bbs.huaweicloud.com/blogs/339148
