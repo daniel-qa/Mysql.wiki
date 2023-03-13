@@ -7,4 +7,9 @@
  
  > * [sql-mode](https://github.com/daniel-qa/Mysql/wiki/sql-mode) 
 
+* [使用者/角色管理] ()
+
+GRANT SELECT ON `db`.* TO 'backup'@'%' IDENTIFIED BY 'backup';
+
+
 * [問題排除](https://github.com/daniel-qa/Mysql/wiki/%E5%95%8F%E9%A1%8C%E6%8E%92%E9%99%A4)
