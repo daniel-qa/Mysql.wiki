@@ -19,7 +19,6 @@ SELECT @@innodb_buffer_pool_size/1024/1024;
 
 
 ###　設定 innodb_buffer_pool_size
-
 情境一：資料庫是直接安裝
 若資料庫是[直接安裝](https://www.jinnsblog.com/2017/08/mysql-mariadb-sample.html)的狀況，可以透過修改組態檔「my.cnf」的方式來設定，該檔位於「/etc/mysql」目錄下，請參考下方步驟進行：
 ```
@@ -29,24 +28,20 @@ vi /etc/mysql/my.cnf
 # 2. 加入以下參數，此範例是將size設定2G
 [mysqld]
 innodb_buffer_pool_size = 2G (或者 innodb_buffer_pool_size = 2048*1024*1024)
-
 ```
 
 情境二：資料庫透過Docker安裝
-``
+```
 # 將值設成600MB
 command: --innodb-buffer-pool-size=600M
 ```
 
 ### 動態設定參數
-
 在MySQL 5.7.5版本之後，可以直接動態的設定參數，MariaDB也適用
 「值」的部分不能直接用G、M等字來設定GB或MB，而必需用數字來呈現，
 重啟後，設定會消失
-
 ```
 SET GLOBAL innodb_buffer_pool_size=2048*1024*1024;
-
 ```
 
 
