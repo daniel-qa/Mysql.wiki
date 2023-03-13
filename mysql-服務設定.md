@@ -7,8 +7,6 @@
 
 * 設定 innodb_buffer_pool_size [#](https://www.jinnsblog.com/2021/12/how-to-set-innodb-buffer-pool-size.html)
 
-https://www.jinnsblog.com/2021/12/how-to-set-innodb-buffer-pool-size.html
-
 ### 查詢「InnoDB Buffer Pool Size」的大小
 
 ```
