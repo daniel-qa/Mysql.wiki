@@ -17,7 +17,7 @@ https://bbs.huaweicloud.com/blogs/339148
 
 认配置下 Buffer Pool 只有 128MB 。
 
-可以通过调整 innodb_buffer_pool_size 参数来设置 Buffer Pool 的大小，一般建议设置成可用物理内存的 60%~80%。
+可以通过调整 innodb_buffer_pool_size 参数来设置 Buffer Pool 的大小，**一般建议设置成可用物理内存的 60%~80%。**
 
 * Buffer Pool 缓存什么？
 
