@@ -20,7 +20,7 @@ SELECT @@innodb_buffer_pool_size/1024/1024;
 
 
 https://bbs.huaweicloud.com/blogs/339148
-
+### Buffer Pool 說明
 * 为什么要有 Buffer Pool？
 虽然说 MySQL 的数据是存储在磁盘里的，但是也不能每次都从磁盘里面读取数据，这样性能是极差的。
 
