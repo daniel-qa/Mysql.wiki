@@ -2,12 +2,12 @@
 * 重啟
 
 
-### Buffer Pool 
+## Buffer Pool 
 > 就是缓存池的意思。
 
 * 設定 innodb_buffer_pool_size [#](https://www.jinnsblog.com/2021/12/how-to-set-innodb-buffer-pool-size.html)
 
-* 查詢「InnoDB Buffer Pool Size」的大小
+### 查詢「InnoDB Buffer Pool Size」的大小
 ```
 SHOW VARIABLES LIKE 'innodb_buffer_pool_size';
 ```
