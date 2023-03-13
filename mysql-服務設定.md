@@ -20,10 +20,8 @@ SELECT @@innodb_buffer_pool_size/1024/1024;
 
 ###　設定 innodb_buffer_pool_size
 
-
 情境一：資料庫是直接安裝
 若資料庫是[直接安裝](https://www.jinnsblog.com/2017/08/mysql-mariadb-sample.html)的狀況，可以透過修改組態檔「my.cnf」的方式來設定，該檔位於「/etc/mysql」目錄下，請參考下方步驟進行：
-
 ```
 # 1. 至「/etc/mysql」目錄中，編輯「my.cnf」
 vi /etc/mysql/my.cnf
