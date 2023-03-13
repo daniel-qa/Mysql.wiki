@@ -40,6 +40,18 @@ innodb_buffer_pool_size = 2G (或者 innodb_buffer_pool_size = 2048*1024*1024)
 command: --innodb-buffer-pool-size=600M
 ```
 
+### 動態設定參數
+
+在MySQL 5.7.5版本之後，可以直接動態的設定參數，MariaDB也適用
+「值」的部分不能直接用G、M等字來設定GB或MB，而必需用數字來呈現，
+重啟後，設定會消失
+
+```
+SET GLOBAL innodb_buffer_pool_size=2048*1024*1024;
+
+```
+
+
 ### Buffer Pool 說明
 https://bbs.huaweicloud.com/blogs/339148
 
