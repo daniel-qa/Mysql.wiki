@@ -13,7 +13,7 @@ SHOW VARIABLES LIKE 'innodb_buffer_pool_size';
 
 /1024/1024」，即會以MB為單位呈現，如果想用GB呈現的話，則是「/1024/1024/1024」
 
-SELECT @@innodb_buffer_pool_size;/1024/1024;
+SELECT @@innodb_buffer_pool_size/1024/1024;
 ```
 
 
