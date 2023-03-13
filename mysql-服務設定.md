@@ -23,7 +23,7 @@ https://bbs.huaweicloud.com/blogs/339148
 
 为此，Innodb 存储引擎设计了一个缓冲池（Buffer Pool），来提高数据库的读写性能。
 
-认配置下 Buffer Pool 只有 128MB 。
+**默认配置下 Buffer Pool 只有 128MB 。**
 
 可以通过调整 innodb_buffer_pool_size 参数来设置 Buffer Pool 的大小，**一般建议设置成可用物理内存的 60%~80%。**
 
