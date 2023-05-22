@@ -61,3 +61,19 @@ that has no explicit DEFAULT clause in its definition
 
 总之，"STRICT_TRANS_TABLES" 提供了更严格的数据验证和处理，以确保数据的完整性和一致性。然而，它可能会导致某些旧的应用程序或代码无法正常工作，因为它对数据的要求更加严格。因此，在启用或禁用这个选项时，应谨慎考虑并测试它对应用程序的影响。
 ```
+
+
+
+* NO_ENGINE_SUBSTITUTION
+```
+"NO_ENGINE_SUBSTITUTION" 是 MySQL 的一个 sql mode 选项之一。它用于在无法使用指定的存储引擎时，决定是否允许 MySQL 替换为其他可用的存储引擎来处理表。
+
+当设置了 "NO_ENGINE_SUBSTITUTION" 选项时，如果指定的存储引擎在当前 MySQL 实例中不可用或未安装，MySQL 将抛出一个错误，阻止创建表或进行其他涉及存储引擎的操作。这意味着 MySQL 不会自动替换为其他可用的存储引擎，而是强制要求使用指定的存储引擎。
+
+这个选项的作用是确保在指定存储引擎不可用时，不会自动替换为其他存储引擎，以避免可能的数据兼容性或功能差异。它要求明确指定所需的存储引擎，并且如果指定的存储引擎不可用，将引发错误。
+
+请注意，当没有指定存储引擎或指定的存储引擎可用时，MySQL 的默认行为是启用 "NO_ENGINE_SUBSTITUTION" 选项，以防止意外的存储引擎替换。如果你希望允许 MySQL 自动替换为可用的存储引擎，可以使用其他的 sql mode 选项，例如 "STRICT_ALL_TABLES" 或 "STRICT_TRANS_TABLES"。
+
+在修改 sql mode 时，需要谨慎考虑和测试其对应用程序的影响，以确保与现有的数据库操作和代码兼容。
+
+```
