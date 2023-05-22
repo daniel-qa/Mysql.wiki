@@ -1,6 +1,6 @@
 * 查詢目前 sql mode 設定
 ```
-@GLOBAL.sql_mode
+select @GLOBAL.sql_mode
 ```
 
 * 設定範例
