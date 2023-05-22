@@ -82,7 +82,8 @@ MySQL 将截断字符串并发出警告。这可以避免数据被截断而导�
 请注意，当没有指定存储引擎或指定的存储引擎可用时，MySQL 的默认行为是启用 "NO_ENGINE_SUBSTITUTION" 选项，
 以防止意外的存储引擎替换。
 
-如果你希望允许 MySQL 自动替换为可用的存储引擎，可以使用其他的 sql mode 选项，例如 "STRICT_ALL_TABLES" 或 "STRICT_TRANS_TABLES"。
+如果你希望允许 MySQL 自动替换为可用的存储引擎，
+可以使用其他的 sql mode 选项，例如 "STRICT_ALL_TABLES" 或 "STRICT_TRANS_TABLES"。
 
 在修改 sql mode 时，需要谨慎考虑和测试其对应用程序的影响，以确保与现有的数据库操作和代码兼容。
 
