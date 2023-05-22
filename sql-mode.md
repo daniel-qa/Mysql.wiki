@@ -1,3 +1,8 @@
+* 查詢目前 sql mode 設定
+```
+
+```
+
 * 設定範例
 ```
 sql-mode="STRICT_TRANS_TABLES,NO_ZERO_IN_DATE,ERROR_FOR_DIVISION_BY_ZERO,NO_ENGINE_SUBSTITUTION"
