@@ -47,3 +47,13 @@ FROM exercise e
 JOIN classes c ON e.ClassID = c.ClassID
 WHERE YEAR(e.ExTime) = 2023 AND MONTH(e.ExTime) IN (9, 10, 11, 12);
 ```
+
+* 關連，並去掉重覆的部分
+
+```
+SELECT DISTINCT m.SchoolID
+FROM exercise e
+JOIN answerinfo ai ON e.ExNO = ai.ExNO
+JOIN member m ON ai.MemberID = m.MemberID
+WHERE YEAR(e.ExTime) = 2023 AND MONTH(e.ExTime) IN (9, 10, 11, 12);
+```
