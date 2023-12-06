@@ -34,3 +34,8 @@ SELECT CourseNO
 FROM exercise
 WHERE YEAR(ExTime) = 2023 AND MONTH(ExTime) IN (9, 10, 11, 12);
 ```
+```
+SELECT COUNT(*) AS TotalCount
+FROM exercise
+WHERE YEAR(ExTime) = 2023 AND MONTH(ExTime) IN (9, 10, 11, 12);
+```
