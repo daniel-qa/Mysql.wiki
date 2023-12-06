@@ -1,5 +1,5 @@
 
-* [基礎SQL查詢]()
+* [基礎SQL查詢](https://github.com/daniel-qa/Mysql/wiki/%E5%9F%BA%E7%A4%8ESQL%E6%9F%A5%E8%A9%A2)
 
 * [mysql 服務設定](https://github.com/daniel-qa/Mysql/wiki/mysql-%E6%9C%8D%E5%8B%99%E8%A8%AD%E5%AE%9A)
 
