@@ -15,3 +15,14 @@ SELECT COUNT(*) AS TotalCount
 FROM `course`
 WHERE YEAR(`CourseBTime`) = 2023 AND MONTH(`CourseBTime`) = 9
 ```
+
+* 一次列出
+```
+SELECT 
+    SUM(CASE WHEN YEAR(`ExTime`) = 2023 AND MONTH(`ExTime`) = 9 THEN 1 ELSE 0 END) AS SeptemberCount,
+    SUM(CASE WHEN YEAR(`ExTime`) = 2023 AND MONTH(`ExTime`) = 10 THEN 1 ELSE 0 END) AS OctoberCount,
+    SUM(CASE WHEN YEAR(`ExTime`) = 2023 AND MONTH(`ExTime`) = 11 THEN 1 ELSE 0 END) AS NovemberCount,
+    SUM(CASE WHEN YEAR(`ExTime`) = 2023 AND MONTH(`ExTime`) = 12 THEN 1 ELSE 0 END) AS DecemberCount
+FROM `exercise`
+WHERE YEAR(`ExTime`) = 2023 AND MONTH(`ExTime`) IN (9, 10, 11, 12)
+```
