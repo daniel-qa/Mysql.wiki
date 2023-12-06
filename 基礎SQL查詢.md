@@ -57,3 +57,15 @@ JOIN answerinfo ai ON e.ExNO = ai.ExNO
 JOIN member m ON ai.MemberID = m.MemberID
 WHERE YEAR(e.ExTime) = 2023 AND MONTH(e.ExTime) IN (9, 10, 11, 12);
 ```
+
+* 列出id關連的名稱
+
+```
+SELECT si.SchoolID,si.SchoolName
+FROM exercise e
+JOIN answerinfo ai ON e.ExNO = ai.ExNO
+JOIN member m ON ai.MemberID = m.MemberID
+JOIN schoolinfo si ON m.SchoolID = si.SchoolID
+WHERE YEAR(e.ExTime) = 2023 AND MONTH(e.ExTime) IN (9, 10, 11, 12)
+GROUP BY si.SchoolID;
+```
