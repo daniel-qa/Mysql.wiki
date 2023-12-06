@@ -26,3 +26,11 @@ SELECT
 FROM `exercise`
 WHERE YEAR(`ExTime`) = 2023 AND MONTH(`ExTime`) IN (9, 10, 11, 12)
 ```
+
+* 列出指定月分的特定欄位
+
+```
+SELECT CourseNO
+FROM exercise
+WHERE YEAR(ExTime) = 2023 AND MONTH(ExTime) IN (9, 10, 11, 12);
+```
