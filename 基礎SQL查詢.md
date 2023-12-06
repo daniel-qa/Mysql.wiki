@@ -39,3 +39,11 @@ SELECT COUNT(*) AS TotalCount
 FROM exercise
 WHERE YEAR(ExTime) = 2023 AND MONTH(ExTime) IN (9, 10, 11, 12);
 ```
+
+* 關連另一張表查詢
+```
+SELECT c.SchoolID
+FROM exercise e
+JOIN classes c ON e.ClassID = c.ClassID
+WHERE YEAR(e.ExTime) = 2023 AND MONTH(e.ExTime) IN (9, 10, 11, 12);
+```
