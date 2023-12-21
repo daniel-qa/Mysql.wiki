@@ -5,8 +5,6 @@
 SELECT * FROM `course` YEAR(`CourseBTime`) = 2023 AND MONTH(`CourseBTime`) >= 10 
 ```
 
-
-
 * 查詢 2023/9 月分資料
 ```
 SELECT *
