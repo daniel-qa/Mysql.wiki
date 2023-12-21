@@ -1,5 +1,10 @@
 # 基礎SQL查詢
 
+```
+SELECT * FROM `course` YEAR(`CourseBTime`) = 2023 AND MONTH(`CourseBTime`) >= 10 
+```
+這個查詢會返回所有在 10 月份或之後開始的課程資訊。
+
 
 * 查詢 2023/9 月分資料
 ```
