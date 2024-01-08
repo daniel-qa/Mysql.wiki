@@ -71,3 +71,12 @@ JOIN course ON e.CourseNO = course.CourseNO
 JOIN schoolinfo si ON course.SchoolID = si.SchoolID
 WHERE YEAR(e.ExTime) = 2023 AND MONTH(e.ExTime) >= 10;
 ```
+
+* 查詢資料庫大小
+
+```
+SELECT table_schema AS "Database", 
+ROUND(SUM(data_length + index_length) / 1024 / 1024, 2) AS "Size (MB)" 
+FROM information_schema.tables 
+GROUP BY table_schema;
+```
