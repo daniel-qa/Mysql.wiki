@@ -70,7 +70,7 @@ SELECT DISTINCT si.SchoolID, si.SchoolName
 FROM exercise e
 JOIN course ON e.CourseNO = course.CourseNO
 JOIN schoolinfo si ON course.SchoolID = si.SchoolID
-WHERE YEAR(e.ExTime) = 2023 AND MONTH(e.ExTime) >= 10;
+WHERE YEAR(e.ExTime) = 2023 AND MONTH(e.ExTime) >= 11;
 ```
 
 * 查詢資料庫大小
